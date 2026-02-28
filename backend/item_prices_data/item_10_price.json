@@ -1,0 +1,14 @@
+{
+    "item_id": 10,
+    "item_name": "Cannon barrels",
+    "current_price": 0,
+    "current_price_formatted": 0,
+    "today_price": -779,
+    "today_change": -779,
+    "today_change_percent": 0,
+    "description": "The barrels of the multicannon.",
+    "members": "true",
+    "stackable": false,
+    "noteable": false,
+    "category": ""
+}

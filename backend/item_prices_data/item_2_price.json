@@ -1,0 +1,14 @@
+{
+    "item_id": 2,
+    "item_name": "Steel cannonball",
+    "current_price": 291,
+    "current_price_formatted": 291,
+    "today_price": -7,
+    "today_change": -298,
+    "today_change_percent": -102.40549828178693,
+    "description": "Ammo suited for a boat's cannon or for a dwarf multicannon.",
+    "members": "true",
+    "stackable": false,
+    "noteable": false,
+    "category": ""
+}
